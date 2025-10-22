@@ -1,0 +1,137 @@
+{
+	"info": {
+		"_postman_id": "ee5523e9-83fc-4dee-9537-c9ef75969b3a",
+		"name": "apache pulsar",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46226912",
+		"_collection_link": "https://leonardo-9661240.postman.co/workspace/Leonardo's-Workspace~6cd0a10c-0dbf-43c5-891f-bf106d5a7e25/collection/46226912-ee5523e9-83fc-4dee-9537-c9ef75969b3a?action=share&source=collection_link&creator=46226912"
+	},
+	"item": [
+		{
+			"name": "GET csrf token",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:7750/pulsar-manager/csrf-token",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7750",
+					"path": [
+						"pulsar-manager",
+						"csrf-token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add super user",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "X-XSRF-TOKEN",
+						"value": "7060e07f-486b-4006-b9b1-d4ba5246fb1a"
+					},
+					{
+						"key": "Cookie",
+						"value": "XSRF-TOKEN=7060e07f-486b-4006-b9b1-d4ba5246fb1a;"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"name\": \"admin\", \"password\": \"apachepulsar\", \"description\": \"test\", \"email\": \"username@test.org\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:7750/pulsar-manager/users/superuser",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "7750",
+					"path": [
+						"pulsar-manager",
+						"users",
+						"superuser"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Criar topico",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/admin/v2/persistent/public/default/topico-teste",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"admin",
+						"v2",
+						"persistent",
+						"public",
+						"default",
+						"topico-teste"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "publicar mensagem topic",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"payload\":\"T2zDoSwgUHVsc2FyIQ==\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/admin/v3/persistent/public/default/topico-teste/send",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"admin",
+						"v3",
+						"persistent",
+						"public",
+						"default",
+						"topico-teste",
+						"send"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

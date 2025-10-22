@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consumer.Pulsar", "Consumer.Pulsar\Consumer.Pulsar.csproj", "{B7B36B4C-13E3-4428-828E-C9B144FDA1DB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01-Presentation", "01-Presentation", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02-Application", "02-Application", "{A3DADD56-76F9-47AE-BA3F-32AA23D4FEC2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03-Domain", "03-Domain", "{503EFC5C-B71E-4B08-A763-CCE18D2F27DA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04-Infra", "04-Infra", "{2FCEB935-ED5E-4DED-AAF0-1A9F8A58B042}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.1-CrossCutting", "4.1-CrossCutting", "{BF0F21AF-3D49-4E87-987A-0F18CCB2E4A9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IoC", "IoC", "{435E794F-E030-4D93-B8DC-0D92F1F8ADA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consumer.Pulsar.IoC", "..\Consumer.Pulsar.IoC\Consumer.Pulsar.IoC.csproj", "{59728DF6-E285-47CE-B066-02CE63A2A1C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Consumer.Pulsar.Application", "..\Consumer.Pulsar.Application\Consumer.Pulsar.Application.csproj", "{D9240E96-8BEB-4F4F-9953-615C401FB172}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Producer.Pulsar", "..\Producer.Pulsar\Producer.Pulsar.csproj", "{DA8B7D05-D6F4-48DE-827D-365E07F88483}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7B36B4C-13E3-4428-828E-C9B144FDA1DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7B36B4C-13E3-4428-828E-C9B144FDA1DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7B36B4C-13E3-4428-828E-C9B144FDA1DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7B36B4C-13E3-4428-828E-C9B144FDA1DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59728DF6-E285-47CE-B066-02CE63A2A1C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59728DF6-E285-47CE-B066-02CE63A2A1C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59728DF6-E285-47CE-B066-02CE63A2A1C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59728DF6-E285-47CE-B066-02CE63A2A1C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9240E96-8BEB-4F4F-9953-615C401FB172}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9240E96-8BEB-4F4F-9953-615C401FB172}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9240E96-8BEB-4F4F-9953-615C401FB172}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9240E96-8BEB-4F4F-9953-615C401FB172}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA8B7D05-D6F4-48DE-827D-365E07F88483}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA8B7D05-D6F4-48DE-827D-365E07F88483}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA8B7D05-D6F4-48DE-827D-365E07F88483}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA8B7D05-D6F4-48DE-827D-365E07F88483}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B7B36B4C-13E3-4428-828E-C9B144FDA1DB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{BF0F21AF-3D49-4E87-987A-0F18CCB2E4A9} = {2FCEB935-ED5E-4DED-AAF0-1A9F8A58B042}
+		{435E794F-E030-4D93-B8DC-0D92F1F8ADA1} = {BF0F21AF-3D49-4E87-987A-0F18CCB2E4A9}
+		{59728DF6-E285-47CE-B066-02CE63A2A1C1} = {435E794F-E030-4D93-B8DC-0D92F1F8ADA1}
+		{D9240E96-8BEB-4F4F-9953-615C401FB172} = {A3DADD56-76F9-47AE-BA3F-32AA23D4FEC2}
+		{DA8B7D05-D6F4-48DE-827D-365E07F88483} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85499A42-9BC9-4945-ABDB-2E757D3AEA9C}
+	EndGlobalSection
+EndGlobal
